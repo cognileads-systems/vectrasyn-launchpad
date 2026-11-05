@@ -10,3 +10,5 @@
 <!-- LOVABLE:END -->
 
 - Keep translations in the shared flat-key dictionaries and switch font tokens through the document language attribute; this preserves independent language/currency state and unchanged English typography.
+- The AI assistant may only use facts from src/config/assistant-knowledge.ts (prices imported from src/data/pricing.ts); replies are server-checked for unapproved prices so it cannot drift from the published menu.
+- Assistant leads go only to the WEBHOOK_URL server secret as form-encoded fields; conversations are never stored.

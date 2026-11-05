@@ -16,6 +16,7 @@ import { Footer } from "../components/site/Footer";
 import { Toaster } from "../components/ui/sonner";
 import { LanguageProvider } from "../i18n";
 import { CartProvider } from "../lib/cart";
+import { AssistantWidget } from "../components/site/AssistantWidget";
 import { FACEBOOK_URL, INSTAGRAM_URL, SITE_URL } from "../lib/site";
 
 function NotFoundComponent() {
@@ -159,6 +160,7 @@ function RootComponent() {
             </main>
             <Footer />
           </div>
+          <AssistantWidget />
           <Toaster />
         </CartProvider>
       </LanguageProvider>
